@@ -2,48 +2,46 @@
 
 let idCounter = 1;
 
-function generateJadwal(data: {nama: string}[][]) {
+function generateJadwal(data: { nama: string }[][]) {
   return data.map((hari) =>
     hari.map((item) => ({
       id: idCounter++,
       ...item,
-    }))
+    })),
   );
 }
 
 const [senin, selasa, rabu, kamis, jumat] = generateJadwal([
   [
-    {nama: "M.Fahril"},
-    {nama: "Romeo Aditya"},
-    {nama: "M.Kevin Febrian"},
-    {nama: "M.Arai Saputra"},
+    { nama: "Haqqi Nur Fajri" },
+    { nama: "Ihsan Pratama" },
+    { nama: "Syahdan Rifa'iq" },
+    { nama: "Fajar Febriansyah" },
   ],
   [
-    {nama: "Ahmad Zaky"},
-    {nama: "Deyxdoro M.A"},
-    {nama: "Yandhi Novian"},
-    {nama: "M.Rizky Aditya"},
-    {nama: "Haqqi Nur Fajri"},
+    { nama: "Satria Iqra" },
+    { nama: "Kiara Lutfiani" },
+    { nama: "Romeo Aditya" },
+    { nama: "Deyxdoro M.A" },
+    { nama: "M.Arai Saputra" },
   ],
   [
-    {nama: "Fajar Febriansyah"},
-    {nama: "Erlangga Wibisono"},
-    {nama: "Azhar Dwi Prasetya"},
-    {nama: "Abeeyasa Tirta W.B"},
+    { nama: "Azka" },
+    { nama: "Sabrina" },
+    { nama: "Ahmad Zaky" },
+    { nama: "M.Rizky Aditya" },
   ],
   [
-    {nama: "Ristrian Satrio Wibowo"},
-    {nama: "Syahdan Rifa'iq"},
-    {nama: "Kayra Sahadewa"},
-    {nama: "Kiara Lutfiani"},
-    {nama: "Sabrina"},
+    { nama: "Ristrian Satrio Wibowo" },
+    { nama: "M.Kevin Febrian" },
+    { nama: "Altamis Azzam" },
+    { nama: "M.Fahril" },
   ],
   [
-    {nama: "Wahid Ilhamsyah"},
-    {nama: "Satria Iqra"},
-    {nama: "Altamis Azzam"},
-    {nama: "Azka"},
-    {nama: "Ihsan Pratama"},
+    { nama: "Azhar Dwi Prasetya" },
+    { nama: "Kayra Sahadewa" },
+    { nama: "Yandhi Novian" },
+    { nama: "Abeeyasa Tirta W.B" },
   ],
 ]);
 
